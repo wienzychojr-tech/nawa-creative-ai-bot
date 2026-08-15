@@ -136,7 +136,9 @@ def telegram_webhook():
 
     return "OK", 200
 
-
+@app.route("/healthz")
+def healthz():
+    return "OK", 200
 def set_webhook():
     if not BOT_TOKEN or not PUBLIC_URL:
         print("BOT_TOKEN atau PUBLIC_URL belum tersedia.")
